@@ -1,35 +1,44 @@
 # Team Page
 
 ## Team Members
-<a href="https://github.com/torvalds">
-<img src="https://avatars3.githubusercontent.com/u/1024025?v=3&s=400" alt="Linus Torvalds" width="100" height="100">
-<a href="https://github.com/douglascrockford">
-<img src="https://avatars0.githubusercontent.com/u/262641?v=3&s=400" alt="Douglas Crockford" width="100" height="100">
-<a href="https://github.com/jeresig">
-<img src="https://avatars1.githubusercontent.com/u/1615?v=3&s=400" alt="John Resig" width="100" height="100">
-<a href="https://github.com/schacon">
-<img src="https://avatars1.githubusercontent.com/u/70?v=3&s=400" alt="Scott Chacon" width="100" height="100">
-<a href="https://github.com/jlord">
-<img src="https://avatars2.githubusercontent.com/u/1305617?v=3&s=400" alt="Jessica Lord" width="100" height="100"><sup>1</sup>
+<a href="https://github.com/monder93">
+<img src="https://avatars2.githubusercontent.com/u/17567384?v=3&s=460" alt="Monder Ashkar" width="100" height="100">
+<a href="https://github.com/hosamkh">
+<img src="https://avatars3.githubusercontent.com/u/17552409?v=3&s=460" alt="Hosam Khatib" width="100" height="100">
+<a href="https://github.com/tareqsa">
+<img src="https://avatars3.githubusercontent.com/u/17565545?v=3&s=460" alt="tareq saeed" width="100" height="100">
+<a href="https://github.com/anisbi">
+<img src="https://avatars1.githubusercontent.com/u/17564575?v=3&s=460" alt="anis bishara" width="100" height="100">
 
 ## Team Diversity
-We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...
+
+We are 4 men from different places working together for the first time .
+
+we are in different ages but in the same education and the same year same experience. 
 
 ## Client
 
+Chefs / audiences .. both are clients and both are humans 
+
 ### Other stakeholders in the project
+
 - Course team
 
-## Team Values
+##Team Values
 
-0. A
-0. B
-0. C
+As contributors and maintainers of this project, we pledge to respect all people who contribute through reporting issues, posting feature requests, updating documentation, submitting pull requests or patches, and other activities.
+Project maintainers have the right and responsibility to remove, edit, or reject comments, commits, code, wiki edits, issues, and other contributions that are not aligned to this Code of Conduct. Project maintainers who do not follow the Code of Conduct may be removed from the project team.
+
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by opening an issue or contacting one or more of the project maintainers.
 
 ## Team Communication
-We discuss development at our [gitter channel](https://gitter.im/jce-il/se-class/2016b)
 
-Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
+1.Meetings
 
+2.[Gitter](https://gitter.im/monder93/ChefsForPeace)
 
-<sup>1</sup> [followers:>=1000](https://github.com/search?o=desc&p=2&q=followers%3A%3E%3D1000&ref=searchresults&s=followers&type=Users)@github
+3.WhatsApp Group
+
+4.E-mail
+
+5.sms
