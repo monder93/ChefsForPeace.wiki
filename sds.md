@@ -10,7 +10,7 @@ The document will show us the system design in several views of diagrams, for ex
 * **Sign-up & Log - in System** - The web application provides Sign-up&Log-in for chefs and members .
 * **Chat System** :speech_balloon: - ability to chat using facebook comments.
 * **Messages**    - ability to send mails and sms from the web application to all members .
-* **invitations** - ability to invite members to meetings and workshops.
+* **Invitations** - ability to invite members to meetings and workshops.
 
 ## UML Diagrams
 ### Deployment Diagrams
@@ -28,7 +28,15 @@ The document will show us the system design in several views of diagrams, for ex
 
 ### Persistence
 
+The data will be saved in a Mongo database structure:
+
+* **Members** - information about the members will be saved in the database .
+
+* **Languages** - languages display will be saved in the database in order to show the web application in different languages.  
+
 ### Non-functional Requirements
+
+* The saved languages interfaces in the database will provide easy way to change the web application languages display in order to make it easy for every application user.  
 
 ### Initial Test Plan
 
