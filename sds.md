@@ -2,15 +2,29 @@
 
 ## Document Goals
 
+This document will explain the software design and the architecture of the "Chefs For Peace" Project web application.
+The document will show us the system design in several views of diagrams, for example : the communication, functionality and behavior between the various components of the system.it will summarize the risks and the non-functional requirements.
+
 ### Main Product Features
 
-## UML Diagrams
+* **Sign-up & Log - in System** - The web application provides Sign-up&Log-in for chefs and members .
+* **Chat System** :speech_balloon: - ability to chat using facebook comments.
+* **Messages**    - ability to send mails and sms from the web application to all members .
+* **invitations** - ability to invite members to meetings and workshops.
 
+## UML Diagrams
 ### Deployment Diagrams
+![depolymentDiagram ](https://github.com/monder93/Files/blob/master/deploymentDiagram.jpg)
 
 ### CRC Cards & Class Diagrams
 
-### Behaviour : Sequence and/or State Diagrams
+![crcDiagram](https://github.com/monder93/Files/blob/master/crcDiagram.png)
+
+![classDiagram](https://github.com/monder93/Files/blob/master/classDiagram.jpg)
+
+### Behavior : Sequence and/or State Diagrams
+
+![LoginSequence](https://github.com/monder93/Files/blob/master/LoginSequence.png)
 
 ### Persistence
 
