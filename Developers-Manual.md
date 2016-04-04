@@ -28,4 +28,4 @@ This code is open-source, under the copy-rights "Azrieli - Jerusalem Collage of 
 
 # Bugs
 
-For bugs support please contact [us](https://github.com/monder93/wiki/Team)
+For bugs support please contact [us](https://github.com/monder93/ChefsForPeace/wiki/Team)
