@@ -9,6 +9,7 @@
 
 ### Expectations:
 We expect the Sign Up to be functioning along with the Database.
+
 We expect the Newsletter to be functioning at the backend.
 
 ### Task distribution:
