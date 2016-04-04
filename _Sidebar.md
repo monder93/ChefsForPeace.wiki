@@ -1,6 +1,5 @@
 * [[Home]]
 * [[Team]]
-    * [Huboard](https://huboard.com/monder93/ChefsForPeace)
 * [[Inception]]
 * [[SRS]]  
 * [[SDS]]
@@ -8,6 +7,7 @@
 * [[Manuals]]
     * [[User Manual]]
     * [[Developers Manual]]
+* [[Huboard]](https://huboard.com/monder93/ChefsForPeace)
 * [[Iterations]]
     * [0 - ZFR](https://github.com/monder93/ChefsForPeace/wiki/Iteration-0---ZFR)
     * [1 - MVP](https://github.com/monder93/ChefsForPeace/wiki/Iteration-1---MVP)
