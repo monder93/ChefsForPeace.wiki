@@ -43,6 +43,23 @@ Following are the User Stories we considered while constructing the Product Back
 
 > Later I am contacted by phone by the organisation staff and is given
 > further instructions.
+***
+> I am an admin. I would like to create a new event. I access the Create Event page.
+
+> I fill in the event's information.
+
+> A new event is added to the homepage. Members can now sign up for it.
+***
+> I am an admin, I would like to edit/delete a user.
+
+> I access the User Management panel, where all these options are available to me.
+***
+> אני לא קורא אנגלית
+
+> אני לוחץ על כפתור שינוי השפה
+
+> האתר עכשו בעברית
+
 
 
 # [Huboard](https://huboard.com/monder93/ChefsForPeace)
