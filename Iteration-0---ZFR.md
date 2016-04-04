@@ -4,3 +4,6 @@ You may access our Product's Backlog using the link above.
 
 # User Stories
 Following are the User Stories we considered while constructing the Product Backlog.
+
+# [Huboard](https://huboard.com/monder93/ChefsForPeace)
+Above is the Huboard we will be using to manage the Backlogs.
