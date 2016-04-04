@@ -10,7 +10,6 @@ Following are the User Stories we considered while constructing the Product Back
 > I would like to visit their website to get more information.
 
 > A lot of content is available to me, although some content requires me to Sign Up
-
 ***
 > I am interested in Signing Up for a membership.
 
@@ -19,7 +18,6 @@ Following are the User Stories we considered while constructing the Product Back
 > I fill the form with my information. I am asked to use a different username because this one is in use.
 
 > I complete the sign up, and receive a confirmation mail.
-
 ***
 > I just completed signing up.
 
@@ -30,9 +28,10 @@ Following are the User Stories we considered while constructing the Product Back
 > A new password is sent to my e-mail.
 
 > I am able to login.
-
 ***
->b
+> I would like to receive updates from the organisation's administration to my e-mail/phone.
 
+> I sign up for their newsletter.
+***
 # [Huboard](https://huboard.com/monder93/ChefsForPeace)
 Above is the Huboard we will be using to manage the Backlogs.
