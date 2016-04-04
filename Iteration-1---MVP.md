@@ -20,4 +20,5 @@ Not discussed yet.
 
 ### Links:
 [Huboard](https://huboard.com/monder93/ChefsForPeace#/milestones)
+[Iteration 1 open issues](https://github.com/monder93/ChefsForPeace/milestones/Iter1)
 
