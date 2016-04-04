@@ -71,3 +71,9 @@ Above is the link to a very initial prototype. It is, and will be, subject to a 
  [Prototype Code](https://github.com/monder93/ChefsForPeace/tree/master/Prototype)
 
 ## [Next iteration](https://github.com/monder93/ChefsForPeace/wiki/Iteration-1---MVP)
+
+# Manual
+
+* [User Manual](https://github.com/monder93/ChefsForPeace/wiki/User-Manual)
+
+* [Developer Manual](https://github.com/monder93/ChefsForPeace/wiki/Developers-Manual)
