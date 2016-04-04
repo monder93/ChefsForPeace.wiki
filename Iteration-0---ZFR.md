@@ -64,3 +64,6 @@ Following are the User Stories we considered while constructing the Product Back
 
 # [Huboard](https://huboard.com/monder93/ChefsForPeace)
 Above is the Huboard we will be using to manage the Backlogs.
+
+# [Prototype](http://chefsforpeace.azurewebsites.net/#/)
+Above is the link to a very initial prototype. It is, and will be, subject to a lot of changes as we progress. The organisation will be notified when a change occurs.
