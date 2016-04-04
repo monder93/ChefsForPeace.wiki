@@ -33,5 +33,17 @@ Following are the User Stories we considered while constructing the Product Back
 
 > I sign up for their newsletter.
 ***
+> I am an admin, I would like to send a newsletter to all the signed up members.
+
+> I go to the send newsletter form, complete it, and send to my members.
+***
+> I am a member who is interested in signing up for an upcoming event.
+
+> I go to the event's page and click the Sign me Up for Event button.
+
+> Later I am contacted by phone by the organisation staff and is given
+> further instructions.
+
+
 # [Huboard](https://huboard.com/monder93/ChefsForPeace)
 Above is the Huboard we will be using to manage the Backlogs.
