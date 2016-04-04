@@ -24,7 +24,7 @@ Please visit our wiki for furthur project info:
 
 ### [User Manual](https://github.com/monder93/ChefsForPeace/wiki/user-manual)
 
-### [Team Page](../../wiki/team)
+### [Team Page](https://github.com/monder93/ChefsForPeace/wiki/Team)
 
 
 ### Project Documents
