@@ -4,7 +4,7 @@
 * [[SRS]]  
 * [[SDS]]
     * [Risk Management](https://github.com/monder93/ChefsForPeace/wiki/inception#risk-management)
-* [[Manuals]]
+* Manuals
     * [[User Manual]]
     * [[Developers Manual]]
 * [Huboard] (https://huboard.com/monder93/ChefsForPeace)
