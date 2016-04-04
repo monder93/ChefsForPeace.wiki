@@ -21,7 +21,18 @@ Following are the User Stories we considered while constructing the Product Back
 > I complete the sign up, and receive a confirmation mail.
 
 ***
-> test
+> I just completed signing up.
+
+> I want to Log In, but I forgot my password.
+
+> No problem, I'll use the retrieve lost password form.
+
+> A new password is sent to my e-mail.
+
+> I am able to login.
+
+***
+>b
 
 # [Huboard](https://huboard.com/monder93/ChefsForPeace)
 Above is the Huboard we will be using to manage the Backlogs.
