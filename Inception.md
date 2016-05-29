@@ -9,12 +9,12 @@ We are going to use a hybrid of Waterfall and Agile processes.
 
 2.orders 
 
-3.contact Chefs via e-mail , sms , whatsapp , chat
+3.contact Chefs via e-mail, sms, chat
 
 ### Initial Planning
-1.Build an HTML5 , CSS3 , Angular , Bootstrap web pages
+1.Build an HTML5 , CSS3 , Angular , Bootstrap web pages, PHP
 
-2.connect our web pages to the database
+2.connect our web pages to the My database
 
 3.test and repair the application and the design as needed
 
