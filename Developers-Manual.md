@@ -7,14 +7,16 @@ The code is managed on 'github', and written the following languages:
 * HTML5
 * CSS3
 * JavaScript
- 
-**Libraries & DataBase :**
+* PHP
 
+*Libraries*
 * Angular
 * bootstrap
-* Node.Js
-* Jade.Js
-* MongoDB
+
+*DataBase* 
+* MySQL
+
+
 
 # License
 
