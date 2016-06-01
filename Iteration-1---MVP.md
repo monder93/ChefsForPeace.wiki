@@ -1,6 +1,7 @@
 ##Following are the plans for Iteration 1 as for June 1.  (1/6/2016)
 
 ### Issues to be completed at Iteration 1:
+
 [Constructing DB](https://github.com/monder93/ChefsForPeace/issues/6)
 
 [Sign up ](https://github.com/monder93/ChefsForPeace/issues/19)
@@ -9,8 +10,29 @@
 
 [View of the web site](https://github.com/monder93/ChefsForPeace/issues/21)
 
+### Inner priority of the issues :
+
+Constructing the database   -   1
+
+Sign Up                     -   2
+
+Sign In                     -   3
+
+View of the website         -   4
+
+### Difficulty of the issues : 
+
+Constructing the database   -   Easy
+
+Sign Up                     -   Hard
+
+Sign In                     -   Medium
+
+View of the website         -   Easy
+
 
 ### Expectations:
+
 We expect the database  to be ready for use.
 
 We expect the Sign Up to be functioning along with the Database.
@@ -30,6 +52,7 @@ We expect to have a good view to the website .
 * View of the website - Tareq Saeed
 
 ### Tests:
+
 1) Database tests : 
 
 * testing connection to the database
