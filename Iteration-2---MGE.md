@@ -2,18 +2,16 @@
 
 Issues to be completed at Iteration 2:
 
-Mail function 
+* Mail function 
 
-gallery of photos 
+* admin panel
 
-Events 
+* Events 
 
 
 ### Expectations
 
 * ready and working function to send mails automatically 
-
-* a fully working gallery with admin panel to upload pictures 
 
 * Event page with some functions like :
 
@@ -27,7 +25,7 @@ Events
 
 * Mailing function  - Monder Ashkar 
 
-* Gallery function  - Monder Ashkar && Hosam Khatib 
+* Admin panel  - Anis Bishara && Tareq Saeed && Monder Ashkar && Hosam Khatib 
 
-* Events            - Anis Bishara && Tareq Saeed
+* Events       - Anis Bishara && Tareq Saeed
 
