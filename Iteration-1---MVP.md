@@ -1,4 +1,4 @@
-##Following are the plans for Iteration 1 as for April 4.
+##Following are the plans for Iteration 1 as for June 1.  (1/6/2016)
 
 ### Issues to be completed at Iteration 1:
 [Constructing DB](https://github.com/monder93/ChefsForPeace/issues/6)
@@ -22,8 +22,11 @@ We expect to have a good view to the website .
 ### Task distribution:
 
 *Constructing the database - Monder Ashkar , Anis Bishara
+
 *Signup - Monder Ashkar
+
 *Signin - Hosam Khatib 
+
 *View of the website - Tareq Saeed
 
 
