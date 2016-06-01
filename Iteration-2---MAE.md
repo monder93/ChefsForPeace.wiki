@@ -1,4 +1,4 @@
-### Iteration 2 - MAG   -- Mail , Gallery , Event--
+### Iteration 2 - MAG   -- Mail , Admin Panel, Event--
 
 Issues to be completed at Iteration 2:
 
