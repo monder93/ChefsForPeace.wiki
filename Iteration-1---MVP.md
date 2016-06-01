@@ -29,6 +29,32 @@ We expect to have a good view to the website .
 
 *View of the website - Tareq Saeed
 
+### Tests:
+1)Database tests : 
+
+*testing connection to the database
+
+*testing inserting to the database
+
+*testing getting out information from the database (retrieval info)
+
+2)Sign Up tests:
+
+*testing if we can finish the sign up with some empty fields 
+
+*testing if we can register more than 1 time using the same email
+
+*testing if we can sign up with wrong confirmation password 
+
+3)Sign In tests:
+
+*testing if we can connect with wrong password 
+
+*testing if we can validate info from database and login using the correct info
+
+4)View of the website tests:
+
+*)talked to the client to get feedback for the new view of the website 
 
 ### Screenshot prior to Iteration 1:
 ![](http://i68.tinypic.com/ji2637.png)
