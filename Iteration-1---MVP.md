@@ -40,6 +40,10 @@ We expect to have a good view to the website .
 
 2) Sign Up tests:
 
+* testing the fields types if correct ,, like the email , password ....
+
+* testing if when we have registration successfull ,, if all the information got inserted to the database 
+
 * testing if we can finish the sign up with some empty fields 
 
 * testing if we can register more than 1 time using the same email
