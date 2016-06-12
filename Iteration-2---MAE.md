@@ -6,7 +6,7 @@ Issues to be completed at Iteration 2:
  
 * [admin panel (the functions)](https://github.com/monder93/ChefsForPeace/issues/11)
 
-* Events 
+* [Events] (https://github.com/monder93/ChefsForPeace/issues/12)
 
 
 ### Expectations
