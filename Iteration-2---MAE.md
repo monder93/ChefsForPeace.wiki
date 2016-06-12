@@ -43,6 +43,28 @@ Issues to be completed at Iteration 2:
 * Events       - Anis Bishara && Tareq Saeed
 
 
-Test : 
+###Tests : 
 
+* Tests for the Events 
 
+1. tried to add new event and checked the database if added it 
+
+2. tried to edit event and checked if it got edited in the database
+
+3. tried to delete event and checked if it got removed from the database
+
+* Test for the users panel 
+
+1. tried to edit user and checked if it got changed in the database
+
+2. tried to delete user and checked if it got removed from the database
+
+3. checked if the ID in the panel page can be rewriting (got good answer it cant as we want )
+
+* Test for the messages Panel 
+
+1. tried to view message from the page using the modal and we got the same as in the database 
+
+2. tried to write long text to see if we can read it correct in the panel and we have good result 
+
+3. tried to delete a message and checked if we got it removed from the database 
