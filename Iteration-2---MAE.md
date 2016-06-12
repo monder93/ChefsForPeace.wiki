@@ -2,8 +2,8 @@
 
 Issues to be completed at Iteration 2:
 
-* Mail function 
-
+* [Mail function](https://github.com/monder93/ChefsForPeace/issues/22)
+ 
 * admin panel (the functions)
 
 * Events 
