@@ -31,5 +31,5 @@ Issues before Iteration 4 :
 
 ![Before Iteration 3](https://github.com/monder93/ChefsForPeace/blob/master/pic/before%20iter3.png)
 
-![After Iteration 3](https://github.com/monder93/ChefsForPeace/blob/master/pic/during%20iter3.png)
+![During Iteration 3](https://github.com/monder93/ChefsForPeace/blob/master/pic/during%20iter3.png)
 
