@@ -1,4 +1,4 @@
-### Iteration 2 - MAG   -- Mail , Admin Panel, Event--
+### Iteration 2 - MAE   -- Mail , Admin Panel, Event--
 
 Issues to be completed at Iteration 2:
 
