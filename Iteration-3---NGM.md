@@ -29,7 +29,6 @@ Iteration 3 - NGM -- Newsletter , Gallery , Multi-Language--
 
 * [Iteration issues] (https://github.com/monder93/ChefsForPeace/milestones/Iter3)
 
-* [milestones](https://huboard.com/monder93/ChefsForPeace#/milestones)
 
 Issues before Iteration 4 :
 
@@ -37,3 +36,6 @@ Issues before Iteration 4 :
 
 ![During Iteration 3](https://github.com/monder93/ChefsForPeace/blob/master/pic/during%20iter3.png)
 
+* [milestones](https://huboard.com/monder93/ChefsForPeace#/milestones)
+
+![MileStone](https://github.com/monder93/ChefsForPeace/blob/master/pic/milestone.png)
