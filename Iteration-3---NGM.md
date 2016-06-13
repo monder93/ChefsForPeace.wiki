@@ -22,6 +22,25 @@ Iteration 3 - NGM -- Newsletter , Gallery , Multi-Language--
 
 * Working website with 3 languages , english , arabic , hebrew.
 
+### Tests :
+
+*Newsletter
+
+1. tried to join the newsletter and checked if the email got added to the database
+
+2. tried to send a message to 1 email and checked if function worked before using it with bulk of emails
+
+* Gallery 
+
+1. tried to add picture and checked the database if picture and its path and info got added 
+
+2. tried to delete pictures and checked if we got it removed from the database 
+
+3. tried to add more than the limit pictures per page and checked if we got a new page created for the exceed pictures
+
+* Multi-Language
+
+1. tried to change languages from different pages 
 
 ### Issue Management:
 
