@@ -90,6 +90,6 @@ We expect to have a good view to the website .
 [Huboard](https://huboard.com/monder93/ChefsForPeace#/milestones)
 [Iteration 1 open issues](https://github.com/monder93/ChefsForPeace/milestones/Iter1)
 
-## [Next iteration](https://github.com/monder93/ChefsForPeace/wiki/Iteration-2---MGE)
+## [Next iteration](https://github.com/monder93/ChefsForPeace/wiki/Iteration-2---MAE)
 
 
