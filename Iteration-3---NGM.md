@@ -19,4 +19,17 @@ Iteration 3 - NGM -- Newsletter , Gallery , Multi-Language--
 * Working website with 3 languages , english , arabic , hebrew.
 
 
+### Issue Management:
+
+* [huboard](https://huboard.com/monder93/ChefsForPeace#/)
+
+* [Iteration issues] (https://github.com/monder93/ChefsForPeace/milestones/Iter3)
+
+* [milestones](https://huboard.com/monder93/ChefsForPeace#/milestones)
+
+Issues before Iteration 4 :
+
+![Before Iteration 3](https://github.com/monder93/ChefsForPeace/blob/master/pic/before%20iter3.png)
+
+![After Iteration 3](https://github.com/monder93/ChefsForPeace/blob/master/pic/after%20iter3.png)
 
