@@ -44,10 +44,11 @@ Iteration 3 - NGM -- Newsletter , Gallery , Multi-Language--
 
 ### Issue Management:
 
-* [huboard](https://huboard.com/monder93/ChefsForPeace#/)
-
 * [Iteration issues] (https://github.com/monder93/ChefsForPeace/milestones/Iter3)
 
+![Iteration 3 Issues](https://github.com/monder93/ChefsForPeace/blob/master/pic/issues%20iter3.png)
+
+* [huboard](https://huboard.com/monder93/ChefsForPeace#/)
 
 Issues before Iteration 4 :
 
