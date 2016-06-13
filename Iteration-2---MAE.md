@@ -68,3 +68,6 @@ Issues to be completed at Iteration 2:
 2. tried to write long text to see if we can read it correct in the panel and we have good result 
 
 3. tried to delete a message and checked if we got it removed from the database 
+
+
+## [Next iteration](https://github.com/monder93/ChefsForPeace/wiki/Iteration-3---NGM)
