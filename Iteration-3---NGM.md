@@ -6,11 +6,11 @@ Iteration 3 - NGM -- Newsletter , Gallery , Multi-Language--
 
 * [Newsletter Join client Side] (https://github.com/monder93/ChefsForPeace/issues/25) 
 
-* (Gallery Admin Panel) [https://github.com/monder93/ChefsForPeace/issues/23]
+* [Gallery Admin Panel] (https://github.com/monder93/ChefsForPeace/issues/23)
 
-* (Gallery Page) [https://github.com/monder93/ChefsForPeace/issues/24]
+* [Gallery Page] (https://github.com/monder93/ChefsForPeace/issues/24)
 
-* (Multi-Language Website) [https://github.com/monder93/ChefsForPeace/issues/17]
+* [Multi-Language Website] (https://github.com/monder93/ChefsForPeace/issues/17)
 
 ### Expectations
 
