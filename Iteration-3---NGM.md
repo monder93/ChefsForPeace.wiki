@@ -2,9 +2,9 @@ Iteration 3 - NGM -- Newsletter , Gallery , Multi-Language--
 
 ### Issues to be completed at Iteration 3 :
 
-* [Newsletter Admin Side] (https://github.com/monder93/ChefsForPeace/issues/13) 
+* [Newsletter (Admin Side)] (https://github.com/monder93/ChefsForPeace/issues/13) 
 
-* [Newsletter Join client Side] (https://github.com/monder93/ChefsForPeace/issues/25) 
+* [Newsletter Join (client Side)] (https://github.com/monder93/ChefsForPeace/issues/25) 
 
 * [Gallery Admin Panel] (https://github.com/monder93/ChefsForPeace/issues/23)
 
