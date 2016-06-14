@@ -24,7 +24,7 @@ Iteration 3 - NGM -- Newsletter , Gallery , Multi-Language--
 
 ### Tests :
 
-*Newsletter
+* Newsletter
 
 1. tried to join the newsletter and checked if the email got added to the database
 
@@ -59,3 +59,6 @@ Issues before Iteration 4 :
 * [milestones](https://huboard.com/monder93/ChefsForPeace#/milestones)
 
 ![MileStone](https://github.com/monder93/ChefsForPeace/blob/master/pic/milestone.png)
+
+## [Next iteration](https://github.com/monder93/ChefsForPeace/wiki/Iteration-3---CSC)
+
