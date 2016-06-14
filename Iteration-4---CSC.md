@@ -23,3 +23,9 @@ Iteration 4 - CSC -- Contact-Us , Session , Comments --
 * comments get inserted into a database .
 
 * a place to show the messages from the database sorted from the last one to the first  
+
+### Issue Management:
+
+[Iteration 4 Issues](https://github.com/monder93/ChefsForPeace/milestones/Iter4)
+
+![Iteration 4 Issue](https://github.com/monder93/ChefsForPeace/blob/master/pic/before%20iter4.png)
