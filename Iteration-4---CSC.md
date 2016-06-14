@@ -1,6 +1,6 @@
 Iteration 4 - CSC -- Contact-Us , Session , Comments --
 
-### Issues to be completed at Iteration 3 :
+### Issues to be completed at Iteration 4 :
 
 * [Contact-Us] (https://github.com/monder93/ChefsForPeace/issues/28) 
 
