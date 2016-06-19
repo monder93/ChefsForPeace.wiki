@@ -36,10 +36,10 @@ Please visit our wiki for furthur project info:
 ### Iteration Pages
 - [Iteration 0 - ZFR](https://github.com/monder93/ChefsForPeace/wiki/Iteration-0---ZFR)
 - [Iteration 1 - MVP]()
-- [Iteration 2 - Feature X]()
-- [Iteration 3 - Feature Y]()
-- [Iteration 4 - Feature Z]()
-- [Iteration 5 - Feature W]()
+- [Iteration 2 - MAE]()
+- [Iteration 3 - NGM]()
+- [Iteration 4 - CSC]()
+- [final Iteration - FINAL]()
 
 
 
