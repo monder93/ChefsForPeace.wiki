@@ -30,7 +30,7 @@ Please visit our wiki for furthur project info:
 ### Project Documents
 - [Project Idea](docs/idea.pdf) ([Presentation](docs/idea-slides.pdf))
 - [Project Inception](https://github.com/monder93/ChefsForPeace/wiki/Inception)
-- [Software Requirements Specification](../../wiki/srs)
+- [Software Requirements Specification](https://github.com/monder93/ChefsForPeace/wiki/SRS)
 - [Software Design Specification](../../wiki/sds)
 
 ### Iteration Pages
