@@ -2,7 +2,7 @@
 
 ### Issues to be completed at final iteration :
 
-* [working website] (https://chefs4peace.com) 
+* [working website] (chefs4peace.com) 
 
 
 ### Expectations
