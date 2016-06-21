@@ -24,6 +24,19 @@ Iteration 4 - CSC -- Contact-Us , Session , Comments --
 
 * a place to show the messages from the database sorted from the last one to the first  
 
+### Tests
+
+* We did contact us test by fill in a contact report and sent it admin, then logged in to database and saw it there.
+
+* Tried to login from the url to cpanel.php without using admin permition ,we got access denied 
+
+* Tried to login from the url to cpanel pages without using admin permition ,we got access denied
+
+* Tried to comment in comments page once by logging in and ones without ligging in, in the first time the username was 
+  written in comment.
+ 
+
+
 ### Issue Management:
 
 [Iteration 4 Issues](https://github.com/monder93/ChefsForPeace/milestones/Iter4)
