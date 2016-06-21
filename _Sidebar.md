@@ -14,7 +14,7 @@
     * [2 - MAE](https://github.com/monder93/ChefsForPeace/wiki/Iteration-2---MAE)
     * [3 - NGM](https://github.com/monder93/ChefsForPeace/wiki/Iteration-3---NGM)
     * [4 - CSC](https://github.com/monder93/ChefsForPeace/wiki/Iteration-4---CSC)
-    * [5 - FINAL](https://github.com/monder93/ChefsForPeace/wiki/Iteration-5---FINAL)
+    * [5 - FINAL](https://github.com/monder93/ChefsForPeace/wiki/FINAL-ITERATION)
 
 
 
